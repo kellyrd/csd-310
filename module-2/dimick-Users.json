@@ -1,0 +1,11 @@
+{
+    "birthdate": "...",
+    "roles": [
+        "Role 1",
+        "Role 2"
+    ],
+    "Dependents": [
+        "Dependent 1",
+        "Dependent 2"
+    ]
+}
